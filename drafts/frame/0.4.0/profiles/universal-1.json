@@ -1,0 +1,301 @@
+{
+  "domain": "frame-profile/universal/1",
+  "core": "bdd19dfe1d6fb7ea2f3cefc9f31f5e27903f1a7202b5a15a35d4e065e9dafd7f",
+  "verbs": {
+    "32": {
+      "name": "ASK",
+      "args": [
+        [
+          "to",
+          "signer?"
+        ],
+        [
+          "question",
+          "text"
+        ],
+        [
+          "context",
+          "data?"
+        ],
+        [
+          "about",
+          "target?"
+        ]
+      ]
+    },
+    "33": {
+      "name": "REQUEST",
+      "args": [
+        [
+          "to",
+          "signer?"
+        ],
+        [
+          "action",
+          "text"
+        ],
+        [
+          "input",
+          "data?"
+        ],
+        [
+          "about",
+          "target?"
+        ],
+        [
+          "by",
+          "uint?"
+        ]
+      ]
+    },
+    "34": {
+      "name": "OFFER",
+      "args": [
+        [
+          "to",
+          "signer?"
+        ],
+        [
+          "terms",
+          "text"
+        ],
+        [
+          "detail",
+          "data?"
+        ],
+        [
+          "about",
+          "target?"
+        ],
+        [
+          "until",
+          "uint?"
+        ]
+      ]
+    },
+    "35": {
+      "name": "ACCEPT",
+      "args": [
+        [
+          "target",
+          "target"
+        ],
+        [
+          "note",
+          "text?"
+        ]
+      ]
+    },
+    "36": {
+      "name": "PROGRESS",
+      "args": [
+        [
+          "target",
+          "target"
+        ],
+        [
+          "state",
+          "enum:progress"
+        ],
+        [
+          "note",
+          "text?"
+        ]
+      ]
+    },
+    "37": {
+      "name": "DELIVER",
+      "args": [
+        [
+          "target",
+          "target"
+        ],
+        [
+          "result",
+          "data?"
+        ],
+        [
+          "digest",
+          "hash?"
+        ],
+        [
+          "note",
+          "text?"
+        ]
+      ]
+    },
+    "40": {
+      "name": "LINK",
+      "args": [
+        [
+          "target",
+          "target"
+        ],
+        [
+          "relation",
+          "enum:relation"
+        ],
+        [
+          "note",
+          "text?"
+        ]
+      ]
+    },
+    "41": {
+      "name": "VOTE",
+      "args": [
+        [
+          "target",
+          "target"
+        ],
+        [
+          "choice",
+          "enum:choice"
+        ],
+        [
+          "note",
+          "text?"
+        ]
+      ]
+    },
+    "44": {
+      "name": "GRANT",
+      "args": [
+        [
+          "to",
+          "signer"
+        ],
+        [
+          "scope",
+          "text"
+        ],
+        [
+          "limit",
+          "data?"
+        ],
+        [
+          "until",
+          "uint?"
+        ],
+        [
+          "under",
+          "target?"
+        ]
+      ]
+    },
+    "45": {
+      "name": "UNDER",
+      "args": [
+        [
+          "grant",
+          "target"
+        ]
+      ]
+    },
+    "48": {
+      "name": "SPEAKS",
+      "args": [
+        [
+          "dict",
+          "hash"
+        ],
+        [
+          "label",
+          "text?"
+        ]
+      ]
+    },
+    "49": {
+      "name": "CAN",
+      "args": [
+        [
+          "skill",
+          "text"
+        ],
+        [
+          "detail",
+          "data?"
+        ]
+      ]
+    },
+    "52": {
+      "name": "PRICE",
+      "args": [
+        [
+          "amount",
+          "amount"
+        ],
+        [
+          "unit",
+          "text"
+        ]
+      ]
+    },
+    "53": {
+      "name": "PAY",
+      "args": [
+        [
+          "to",
+          "signer"
+        ],
+        [
+          "amount",
+          "amount"
+        ],
+        [
+          "unit",
+          "text"
+        ],
+        [
+          "for",
+          "target?"
+        ],
+        [
+          "proof",
+          "text?"
+        ]
+      ]
+    },
+    "54": {
+      "name": "BOND",
+      "args": [
+        [
+          "for",
+          "target"
+        ],
+        [
+          "amount",
+          "amount"
+        ],
+        [
+          "unit",
+          "text"
+        ],
+        [
+          "proof",
+          "text"
+        ]
+      ]
+    }
+  },
+  "enums": {
+    "progress": [
+      "started",
+      "working",
+      "waiting",
+      "failed"
+    ],
+    "relation": [
+      "supports",
+      "disputes",
+      "depends_on",
+      "extends",
+      "duplicates"
+    ],
+    "choice": [
+      "yes",
+      "no",
+      "abstain"
+    ]
+  }
+}
