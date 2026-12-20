@@ -1,0 +1,379 @@
+{
+  "spec": "frame/coding/1",
+  "requests": {
+    "valid": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"1296e29dde915c56daac2332327e578a2db1bf8d09318ab88ebb2a91d76532c1b64721795d19a5f95fb84cfe4c7e0882f8e37a7ab9867a3e6a77622a66fa4702\"}",
+    "duplicate": "{\"v\":1,\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"1296e29dde915c56daac2332327e578a2db1bf8d09318ab88ebb2a91d76532c1b64721795d19a5f95fb84cfe4c7e0882f8e37a7ab9867a3e6a77622a66fa4702\"}",
+    "tampered": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"changed\",\"sig\":\"1296e29dde915c56daac2332327e578a2db1bf8d09318ab88ebb2a91d76532c1b64721795d19a5f95fb84cfe4c7e0882f8e37a7ab9867a3e6a77622a66fa4702\"}",
+    "open": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,null,\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"2864b7ec1deeec136bfa2a0d41851b611920004eeb2eb24d85fe5698c90ebf200c9b380e30d6b3bc3dcb0237e1cf7b3adfd29e2bfcbef3af4dcd05f4017daf00\"}",
+    "self": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"68530d0f9cd65c019cd60cbddea2067d725a22e1fc285adff18b83dcc296f2de6068f15cc3fb78d1c70b97575b172b7b2095a6051e1aef33a24404cd2f82c806\"}",
+    "unknown action": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/2\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"036c723ce4857497aa2f2e93b07fa4ff7df46dc59b1ead4779f1b58ebb1f2a799104918f488082053dcd053e4b6a34386d718f3fdb5e0b9970d91de0e69e2902\"}",
+    "mixed": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null],[49,\"extra\",null]],\"gloss\":\"\",\"sig\":\"687fa7b8a4a5446ff15beb87579eb746520fcd1f94f18dc011a06d1223c56b635aebb82198553adf06af601f6d5f43ab979f47ec1e00e9754d50262e083a100b\"}",
+    "delegated": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[45,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\"],[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"285c55e70a3035ae64fd9a243514a120261cf25eb30f599ea992d89ea6f5cdf3aa11a8ecd0afe2817404dfe5b727bf2afdade90e1af9cbdde03380d3178a4a0b\"}",
+    "wrong verb": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[49,\"frame/coding/1\",null]],\"gloss\":\"\",\"sig\":\"880bb2c0fc1b5cf618083438f4b300b9c3b304121393ed416e8113cd10d0783e9689966f9e3096675bfbd34f3d6d5439c531f258550bc9d72419a2259a732e02\"}",
+    "control": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"a\\u0000b\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"14b13d95e53c6a644d98d24c225a6df1c86cdf0ee5e781c5b62e52208138f362a9e56c2bd3d3ce98df6fff8ff64827d70761f9c92bdac2bcbb0472b42124580d\"}",
+    "unknown field": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"],\"extra\":42},null,null]],\"gloss\":\"\",\"sig\":\"74cc1dbf2c6cec15c48c59bd08648a323e554a96789e9f01ecd6dc252f4f69f8e58b097f14cb9b3dad2a0b72c5051840aac4a39bafdc36a029fc36117f252f08\"}",
+    "missing field": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":null,\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"5ec4994f64b379d7ca8efbc6b437c90e03b23a49d71f70b19f289645f1527d5a70de7929bd3d5d2b66a80b7511acadce7f3d8e19f473cd7d60c46bf0b8212804\"}",
+    "bad op": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"deploy\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"4e947998b9ceeef32580da30621a2cdc19346b9e8c610fa92ce355a14e050c3dfc2ed465da1b83e33684d61c13f1544e66eef8c9d68b73a560ab0f6b95ab010c\"}",
+    "short revision": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"a1b2c3d\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"28f9184e10740afffbbcbf6fb698939e7cd83776e8c6d433cdbc8c0ba65a5dea14e2c710ad14035fc37b97819198939b53bdf1b215e0ba0737363e512f39200a\"}",
+    "traversal": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/../x\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"4a903d23b6df78c319a3e9169124fd7bf57c1b606c59ba412a5d2e1696584249a67f82a55c0645f94420fda8d676e4b902a10b2662178cd32bae541613661d07\"}",
+    "drive": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"C:/file\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"8d7d9a6f740ef86a52cfa60455ead3cc85ddd3db11e7ad5d12e66dfa0b19eeddf44a3b93c3188ae2ad1de48cbe1f5c20db20b55536cbe200a11fe45702294a0f\"}",
+    "absolute": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"/file\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"24106a62c1eef96263a361502fb93241ef93f98c6496dd5050ff70693d1edb0882da3b7f81c1fa9d75535edc042a2e82a8e478802f9d9f36661d4a4efbb77108\"}",
+    "backslash": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"a\\\\b\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"18361206505d766d49022d1ae0dd6ee4eb30d8df68df4fe6366119182985be1b31e8450e6091bf537f6692c988359a4e11cc991ef413e0675e447dec0b6db400\"}",
+    "empty segment": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src//x\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"a0001ddf78d81cfd5188cf4e237dd2a73586303bc9124400dc05d7936e9ab37e26e68e98ebe3b4cb653f78f15288ab0b5bc0a77b084b72e105fc10f2e63c2101\"}",
+    "line feed": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/a\\nb\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"2fb9f0bf72716dd60941e0e5b27c52d8a3e96bc1c63058829a922ff2b1da2d799d8a56a21e1bc0932e728009b4639fdf7a802d75af0268a795d482f9d0bfd50a\"}",
+    "duplicate path": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"a\",\"a\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"18cb737f4a2a4bc1b510961487ed867a11675ffcf074399ee8dd0c9df3090365f8658c4e18d2b496168c066e74887731a0692ea6207d8918922e850681422d03\"}",
+    "path byte limit": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"dc1afa155475cd30dc519259532b558aea6b661194644d32444597c280ccc45bdfbd34b101fc4f87f001cd5acb3b322f27c18ebcf529a8da325c5bd7e92e7e01\"}",
+    "repo byte limit": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"unit\",\"lint\"]},null,null]],\"gloss\":\"\",\"sig\":\"b9faf2f133798ac30e73720495fd0ae37f16af45e88fbd05a2a296fd0a36c57c0c1fcfeb04646aaff52ccd23cdb5425560e0987de30953dd8ea5df7abd60470d\"}",
+    "check syntax": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"run me\"]},null,null]],\"gloss\":\"\",\"sig\":\"470cae0ff02f3331e011179adac1ba053c5a265766f92ac6361c7bf0b4a7551699837479f9e308272b396dedf5d093fb86378d9313234fc4f8990bf078d0a909\"}",
+    "duplicate check": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"a\",\"a\"]},null,null]],\"gloss\":\"\",\"sig\":\"4642f66cc997ca58c2e7d0f1e2b2f0fb73c7586d5be374b330105f92c43c5799ba7434fcd683ad38055ecdf6686eeabfd586076f51bbaa878390b00148f9bf0a\"}",
+    "too many checks": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[33,\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"frame/coding/1\",{\"op\":\"patch\",\"repo\":\"example/calculator\",\"base\":\"1111111111111111111111111111111111111111\",\"paths\":[\"src/π.js\"],\"goal\":\"Return the radius.\",\"checks\":[\"t0\",\"t1\",\"t2\",\"t3\",\"t4\",\"t5\",\"t6\",\"t7\",\"t8\",\"t9\",\"t10\",\"t11\",\"t12\",\"t13\",\"t14\",\"t15\",\"t16\",\"t17\",\"t18\",\"t19\",\"t20\",\"t21\",\"t22\",\"t23\",\"t24\",\"t25\",\"t26\",\"t27\",\"t28\",\"t29\",\"t30\",\"t31\",\"t32\"]},null,null]],\"gloss\":\"\",\"sig\":\"c567127e016bcc9e154e929bebd82ad4adddf139dcc2f292f0f1397c4efa6d3278517d08bf6ef6c7e26b1e52a0ac52b02e7c24a4fc597b326f65dee8a0d36a02\"}"
+  },
+  "deliveries": {
+    "valid": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"33a14e4e02c55c328e4cbd8e947bce4617a25d55a362804b4710988ae8e03798675764ae3852959735e447223539c09396547a56cbbb0a6e67353b8434269d04\"}",
+    "duplicate": "{\"v\":1,\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"33a14e4e02c55c328e4cbd8e947bce4617a25d55a362804b4710988ae8e03798675764ae3852959735e447223539c09396547a56cbbb0a6e67353b8434269d04\"}",
+    "tampered": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"changed\",\"sig\":\"33a14e4e02c55c328e4cbd8e947bce4617a25d55a362804b4710988ae8e03798675764ae3852959735e447223539c09396547a56cbbb0a6e67353b8434269d04\"}",
+    "blocked": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"blocked\",\"summary\":\"Missing fixture.\",\"checks\":[{\"id\":\"unit\",\"status\":\"skip\"},{\"id\":\"lint\",\"status\":\"skip\"}]},null,null]],\"gloss\":\"\",\"sig\":\"a64bdd5bade77187cf2c411313c4fd05db63047e089a52d219d7f9e0036077916aa1f7668b04c2267ea0c470e9bd1f649e74a2d336febd0a449c7f36eaf8670d\"}",
+    "unexpected digest": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"blocked\",\"summary\":\"Missing fixture.\",\"checks\":[{\"id\":\"unit\",\"status\":\"skip\"},{\"id\":\"lint\",\"status\":\"skip\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"b474d3429fde22cce599f774d239837dc15441b0a3aa822aa653cf576bdc0f7593749f5ce9452ab8efb859c878b12a2403db4867c8a0bc3c4f09e66642e2ee04\"}",
+    "missing digest": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},null,null]],\"gloss\":\"\",\"sig\":\"7f9e6797d0ab31211703d698318d06bea3a6811898bb791fe698890947c1698cc6caec16cf665e13a1a6871bfa3c268d9d8b18b739933c5b18ac845e549e7206\"}",
+    "malformed digest": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"bad\",null]],\"gloss\":\"\",\"sig\":\"e9e9157ab97392f91f6fd6aac228e14c88d2d31a8ec0970a592bd235a7e3b25d0ebe75380fb85ccb1bd694d60959ecac38bd19f21abbec423b0e4625461f910b\"}",
+    "wrong target": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"cd6672837f6002083adb9f83e5958736ee9b502bcd0918a8fb1257cd58f0f9014e8cc2245f742c24aa309ad511f78b6cab3db74a0a0e7bead2c04906b786620e\"}",
+    "wrong signer": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"d48f88c1cea5c8164ef9130e0344f03678bf16eef6a27b6e8983384bc0d95fc8\",\"pub\":\"302a300506032b6570032100f4f8540121edf6a6d9c503f8288069073ae759c7a8af3f5ec1cbad6655b9e59d\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"8a4c612286e84abdb4278d0d9ffa26a0180751a7a62dbc0c3fb2b61afed1b77d42e0e601e71c16d5791503250d148a6cb6ce09b1394bb9812f8548905ab8a708\"}",
+    "self answer": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"f74b519d52b6f0058933192c213f0fcdc77fff91df38f4495cd4eeae27b050ed\",\"pub\":\"302a300506032b65700321007e0dffce1a2e103406c9ad7e990fb42c95a986b017cc6d7ac823a5baf54d70d6\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"393b8499fe16028629ba92ec599f5d7014a2224b669deadffc2b441c43de85a06306d504dd6c05017eefb7b0c0eaffb27a2039788605b75f8b943092a6bf0c07\"}",
+    "delegated answer": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[45,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\"],[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"91133ae12d34cbd3896da9502751d2e8d1f111b20d5409952c8be9f999b53cd12379d9b900b3cd42b4a0d7b2f87b6dd9730bab85dc25baaa1e85ea13caa5dc01\"}",
+    "extra field": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}],\"command\":\"ignored\"},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"cadf6eeb0a51c7bbf4b98c5cf10ad056a7dbe41e9ab6ed607377ee36450e11d09f4d30738f24f9df37b757a562455c6fa0b21f1cd49d61ab72d6543a04054406\"}",
+    "unknown version": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/2\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"3fd0318616ea9ba9288396059b9eb9ce178d00d5cb89a3a3304395e004e034fc898ee36cae37e1652a727a268e0b69cb0172411b235754b40e429bb1521c2401\"}",
+    "unknown outcome": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"maybe\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pass\"},{\"id\":\"lint\",\"status\":\"fail\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"0e6f9e7cd0fba12a37ed2563ee888293ff355dd1628e9399e76bebcf6466d823a685cad0bfc728ff3d29fd1d96e408a960c67bc3c57ac168a0df1bf6f73c3709\"}",
+    "unknown status": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"unit\",\"status\":\"pending\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"fa9e124afd53faf0d423fe90e64aa0c459d824c365f3ffc34989645a6c2372170771a20a81a82b956b4ffcadd2fa0dd0f00fdc43738505a6cc5425ee9055ee0f\"}",
+    "missing check": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"a6e3506cc06e93c501979ac4b4ed0fc88fc6d0a0f13481b8f325bec3f51b97d50173e67b0feaf661ee30abffced2355db68e1462f72f2f838d621edfc0647c0a\"}",
+    "reordered checks": "{\"v\":1,\"dict\":\"3b887bdd215338d976f62231f1e3eb2c57942f0bd74946fcce09d7a11d8fa20b\",\"signer\":\"914f92f281a2ea5d794c4d2e230eb9346e34d777962b3744b07f3b11ed6a527a\",\"pub\":\"302a300506032b6570032100e4f80ff500119b7c14597449891d5675847b2c65188233efaadf2dc1ee139bf0\",\"seq\":0,\"prev\":null,\"frames\":[[37,\"6b840e8ec81f4aa03b2ee82c238391e078fd02a864386f2e5c79a8bdbc5ad600\",{\"spec\":\"frame/coding/1\",\"outcome\":\"completed\",\"summary\":\"Proposed change.\",\"checks\":[{\"id\":\"lint\",\"status\":\"fail\"},{\"id\":\"unit\",\"status\":\"pass\"}]},\"c93f3ce82a57719099c805ec365d6cdbc04893b3b85c04e2d97efaa71b0c1ae7\",null]],\"gloss\":\"\",\"sig\":\"d88aa5e437954b13cb199ba8faa7f927862d73fb29244f98f3c2e2a931ac718c8ff41cf1090b83311f5637da68beebf55d7ca53c43f89c64c63ee20fd9067b0e\"}"
+  },
+  "artifacts": {
+    "patch": "LS0tIGEvc3JjL8+ALmpzCisrKyBiL3NyYy/PgC5qcwpAQCAtMSArMSBAQAotcmV0dXJuIGQ7CityZXR1cm4gZC8yOwo=",
+    "other": "AA==",
+    "empty": ""
+  },
+  "cases": [
+    {
+      "name": "bound patch",
+      "request": "valid",
+      "delivery": "valid",
+      "artifact": "patch",
+      "expect": "OK"
+    },
+    {
+      "name": "changed request",
+      "request": "tampered",
+      "delivery": "valid",
+      "artifact": "patch",
+      "expect": "BAD_SIG"
+    },
+    {
+      "name": "changed delivery",
+      "request": "valid",
+      "delivery": "tampered",
+      "artifact": "patch",
+      "expect": "BAD_SIG"
+    },
+    {
+      "name": "duplicate request key",
+      "request": "duplicate",
+      "delivery": "valid",
+      "artifact": "patch",
+      "expect": "BAD_ENCODING"
+    },
+    {
+      "name": "duplicate delivery key",
+      "request": "valid",
+      "delivery": "duplicate",
+      "artifact": "patch",
+      "expect": "BAD_ENCODING"
+    },
+    {
+      "name": "substituted bytes",
+      "request": "valid",
+      "delivery": "valid",
+      "artifact": "other",
+      "expect": "BAD_ARTIFACT"
+    },
+    {
+      "name": "missing bytes",
+      "request": "valid",
+      "delivery": "valid",
+      "artifact": null,
+      "expect": "BAD_ARTIFACT"
+    },
+    {
+      "name": "empty bytes",
+      "request": "valid",
+      "delivery": "valid",
+      "artifact": "empty",
+      "expect": "BAD_ARTIFACT"
+    },
+    {
+      "name": "open",
+      "request": "open",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "self",
+      "request": "self",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "unknown action",
+      "request": "unknown action",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "mixed",
+      "request": "mixed",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "delegated",
+      "request": "delegated",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "wrong verb",
+      "request": "wrong verb",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "control",
+      "request": "control",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_ARGS"
+    },
+    {
+      "name": "unknown field",
+      "request": "unknown field",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "missing field",
+      "request": "missing field",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "bad op",
+      "request": "bad op",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "short revision",
+      "request": "short revision",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "traversal",
+      "request": "traversal",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "drive",
+      "request": "drive",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "absolute",
+      "request": "absolute",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "backslash",
+      "request": "backslash",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "empty segment",
+      "request": "empty segment",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "line feed",
+      "request": "line feed",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "duplicate path",
+      "request": "duplicate path",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "path byte limit",
+      "request": "path byte limit",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "repo byte limit",
+      "request": "repo byte limit",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "check syntax",
+      "request": "check syntax",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "duplicate check",
+      "request": "duplicate check",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "too many checks",
+      "request": "too many checks",
+      "delivery": null,
+      "artifact": null,
+      "expect": "BAD_REQUEST"
+    },
+    {
+      "name": "blocked",
+      "request": "valid",
+      "delivery": "blocked",
+      "artifact": null,
+      "expect": "OK"
+    },
+    {
+      "name": "unexpected bytes",
+      "request": "valid",
+      "delivery": "blocked",
+      "artifact": "patch",
+      "expect": "BAD_ARTIFACT"
+    },
+    {
+      "name": "unexpected digest",
+      "request": "valid",
+      "delivery": "unexpected digest",
+      "artifact": null,
+      "expect": "BAD_ARTIFACT"
+    },
+    {
+      "name": "missing digest",
+      "request": "valid",
+      "delivery": "missing digest",
+      "artifact": "patch",
+      "expect": "BAD_ARTIFACT"
+    },
+    {
+      "name": "malformed digest",
+      "request": "valid",
+      "delivery": "malformed digest",
+      "artifact": "patch",
+      "expect": "BAD_ARGS"
+    },
+    {
+      "name": "wrong target",
+      "request": "valid",
+      "delivery": "wrong target",
+      "artifact": "patch",
+      "expect": "WRONG_TARGET"
+    },
+    {
+      "name": "wrong signer",
+      "request": "valid",
+      "delivery": "wrong signer",
+      "artifact": "patch",
+      "expect": "WRONG_RESPONDER"
+    },
+    {
+      "name": "self answer",
+      "request": "valid",
+      "delivery": "self answer",
+      "artifact": "patch",
+      "expect": "WRONG_RESPONDER"
+    },
+    {
+      "name": "delegated answer",
+      "request": "valid",
+      "delivery": "delegated answer",
+      "artifact": "patch",
+      "expect": "BAD_DELIVERY"
+    },
+    {
+      "name": "extra field",
+      "request": "valid",
+      "delivery": "extra field",
+      "artifact": "patch",
+      "expect": "BAD_DELIVERY"
+    },
+    {
+      "name": "unknown version",
+      "request": "valid",
+      "delivery": "unknown version",
+      "artifact": "patch",
+      "expect": "BAD_DELIVERY"
+    },
+    {
+      "name": "unknown outcome",
+      "request": "valid",
+      "delivery": "unknown outcome",
+      "artifact": "patch",
+      "expect": "BAD_DELIVERY"
+    },
+    {
+      "name": "unknown status",
+      "request": "valid",
+      "delivery": "unknown status",
+      "artifact": "patch",
+      "expect": "BAD_DELIVERY"
+    },
+    {
+      "name": "missing check",
+      "request": "valid",
+      "delivery": "missing check",
+      "artifact": "patch",
+      "expect": "CHECK_MISMATCH"
+    },
+    {
+      "name": "reordered checks",
+      "request": "valid",
+      "delivery": "reordered checks",
+      "artifact": "patch",
+      "expect": "CHECK_MISMATCH"
+    }
+  ]
+}
